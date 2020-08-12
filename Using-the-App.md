@@ -1,4 +1,4 @@
-# Using the app
+# App Preview
 ![](https://github.com/Senior-Design-ZotPonics/Documentation/blob/master/App%20Recording.gif)
 
 ## Home Page
